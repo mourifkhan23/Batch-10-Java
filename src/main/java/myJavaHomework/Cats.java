@@ -49,9 +49,6 @@ public class Cats {
         System.out.println("obj2 breed is " + obj2.breed);
         System.out.println("obj2 gender is a " + obj2.gender);
         System.out.println("obj2 eats " + obj2.food);
-
-
-        System.out.println (Potato);
     }
 
 
