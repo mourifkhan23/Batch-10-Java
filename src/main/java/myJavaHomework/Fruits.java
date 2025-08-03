@@ -1,5 +1,7 @@
 package myJavaHomework;
 
+import java.sql.SQLOutput;
+
 public class Fruits {
 
     String name;
@@ -37,6 +39,8 @@ public class Fruits {
                 System.out.println("Mango firstLetter is " + Mango.firstLetter);
                 System.out.println("is Mango healthy" + Mango.isHealthy);
                 System.out.println("Mango price is " + Mango.price);
+
+            System.out.println(Mango);
 
     }
 
