@@ -87,16 +87,10 @@ public class DataTypes {
             // Example - model = "iphone16"
 
 
-
-
-
+        System.out.println("Git change");
 
 
     }
-
-
-
-
 
 
 
